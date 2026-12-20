@@ -5,7 +5,7 @@
 - 🔗 **[CivicSpot](https://github.com/HarshDhoriyani/civicspot)** ([Live Demo](https://civicspot.vercel.app)) — Full-Stack Civic Issue Reporting & Geolocation Platform
 - 🔗 **[SpectraPI](https://github.com/HarshDhoriyani/SpectraPI)** — Adaptive Spectral Tempering for Associative Memory *(Anvil Hackathon 2026 National Runner-Up)*
 - 🔗 **[GovLens](https://github.com/HarshDhoriyani/GovLens)** — Government Service Delivery Intelligence Platform (Python, SQL, Power BI)
-- 🔗 **[Swasthya Mitra](https://github.com/HarshDhoriyani/Swasthya-mitra)**  — AI-Powered Healthcare Microservices Platform
+- 🔗 **[AgentReview](https://github.com/HarshDhoriyani/AgentReview)**  — Multi-Agent GitHub PR Reviewer (Python, Agno)
 
 ---
 
