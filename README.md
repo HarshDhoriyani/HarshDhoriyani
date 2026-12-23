@@ -23,10 +23,10 @@
 Java • JavaScript (ES6+) • TypeScript • Python • SQL
 
 **Frontend:**  
-React.js • Next.js • Tailwind CSS • HTML5 • CSS3
+React.js • Tailwind CSS • HTML5 • CSS3
 
 **Backend & Databases:**  
-Node.js • Express.js • FastAPI • REST APIs • Socket.IO • JWT • MySQL • MongoDB
+Node.js • Express.js • REST APIs • Socket.IO • JWT • MySQL • MongoDB
 
 **Data Analytics & ML:**  
 Pandas • NumPy • Scikit-learn • Matplotlib • Seaborn • Power BI
